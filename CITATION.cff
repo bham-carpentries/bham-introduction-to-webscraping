@@ -5,7 +5,7 @@
 # ensuring that the author list and other fields remain accurate.
 
 cff-version: 1.2.0
-title: FIXME
+title: Introduction to Web Scraping
 message: >-
   Please cite this lesson using the information in this file
   when you refer to it in publications, and/or if you
@@ -13,10 +13,29 @@ message: >-
   training material.
 type: dataset
 authors:
-  - given-names: FIXME
-    family-names: FIXME
+  - given-names: Louise
+    family-names: Brown
+    email: l.p.brown@bham.ac.uk
+    affiliation: 'University of Birmingham, Advanced Research Computing'
+    orcid: 'https://orcid.org/0000-0001-6493-6850'
+  - given-names: Jose David
+    family-names: Niño Muriel
+    email: jose_nino@ucsb.edu
+    affiliation: 'University of California, Santa Barbara'
+    orcid: 'https://orcid.org/0000-0002-1841-8355'
+  # Contributed specifically for the UK ethics and legal section
+  - given-names: Lisa
+    family-names: Bird
+    email: l.s.bird@bham.ac.uk
+    affiliation: 'University of Birmingham'
+    website: 'https://www.linkedin.com/in/lisa-bird-81aa2253/'
+repository-code: 'https://github.com/bham-carpentries/bham-introduction-to-webscraping'
+url: 'https://bham-carpentries.github.io/bham-introduction-to-webscraping/'
 abstract: >-
-  FIXME Replace this with a short abstract describing the
-  lesson, e.g. its target audience and main intended
-  learning objectives.
+  This lesson teaches people with no prior knowledge about the structure of web pages 
+  and how to do web scraping using a browser extension.
+keywords:
+  - web scraping
+  - html
+  - Web Scraper
 license: CC-BY-4.0
