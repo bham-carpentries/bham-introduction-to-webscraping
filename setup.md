@@ -2,7 +2,13 @@
 title: Setup
 ---
 
+::::::::::::::::::::::::::::::::::::::: instructor
 
+**Pre-testing**
+
+Instructors are strongly encouraged to test all materials for this lesson no more than 2 weeks prior to teaching. Due to reliance on web-based resources (browsers, extensions, and source data) functionality may change without notice.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
 
 ## Software Setup
 
